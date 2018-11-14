@@ -3,6 +3,7 @@
 Please participate in the PureScript Podcast planning!
 
 Planning:
+- [Schedule](schedule)
 - [Basic questions](basic_questions)
 - [Philosophical questions](philosophical_questions)
 - [Topic ideas](topic_ideas)
