@@ -13,3 +13,7 @@ It's helpful to have a list of conversation starters, recurring fun questions, i
 ### Conversation Starters
 
 - 
+
+### Philosophical Questions
+
+- 
