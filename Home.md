@@ -6,7 +6,7 @@ Planning:
 - [Schedule](schedule)
 - [Common conversation content](Common-Conversation-Content)
 - [Topic ideas](Topic-Ideas)
-- [Special segments](special_segments)
+- [Content segments](Content-Segments)
 
 A cast consisting of camaraderie conveniently co-located with your compact-phone.
 
