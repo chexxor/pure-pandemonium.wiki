@@ -6,7 +6,7 @@ Planning:
 - [Schedule](schedule)
 - [Basic questions](basic_questions)
 - [Philosophical questions](philosophical_questions)
-- [Topic ideas](topic_ideas)
+- [Topic ideas](topic-ideas)
 - [Special segments](special_segments)
 
 A cast consisting of camaraderie conveniently co-located with your compact-phone.
