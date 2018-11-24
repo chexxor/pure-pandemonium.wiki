@@ -3,10 +3,12 @@
 Please participate in the PureScript Podcast planning!
 
 Planning:
-- [Schedule](schedule)
-- [Common conversation content](Common-Conversation-Content)
 - [Topic ideas](Topic-Ideas)
 - [Content segments](Content-Segments)
+- [Common conversation content](Common-Conversation-Content)
+- [Schedule](Schedule)
+
+### Alliterative Allegories
 
 A cast consisting of camaraderie conveniently co-located with your compact-phone.
 
