@@ -5,11 +5,16 @@ Ideas at this stage can be relatively unstructured. Content creators can work th
 
 Can harvest ideas from the ["PS Unscripted Topics" AllOurIdeas question](https://www.allourideas.org/purescript-unscripted-topics/results).
 
+Actually, maybe we should move this to a Google Sheet.
+
 ### Topic Idea
 
-Topic Idea Template: <pre>Topic name - "People, Knowledgeable, About it"</pre>
+Can add people who are knowledgeable about the topic after the topic itself on the same line.
 
-- (topic idea here)
+- Topology
+- Type class alternatives in other languages
+- Neat features of other programming languages
+- 
 
 ## Topic Ideas Pipeline
 
