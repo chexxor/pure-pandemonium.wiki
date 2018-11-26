@@ -10,7 +10,7 @@ Can add people who are knowledgeable about the topic after the topic itself on t
 - Topology
 - Type class alternatives in other languages
 - Neat features of other programming languages
-- 
+- Type providers
 
 ## Topic Ideas Pipeline
 
