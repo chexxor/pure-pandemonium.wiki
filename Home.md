@@ -4,7 +4,7 @@ Please participate in the PureScript Podcast planning!
 
 Planning:
 - [Topic ideas](Topic-Ideas)
-- [Potential Guests](Potential-Guests)
+- [People of interest](People-of-Interest)
 - [Content segments](Content-Segments)
 - [Common conversation content](Common-Conversation-Content)
 - [Schedule](Schedule)
