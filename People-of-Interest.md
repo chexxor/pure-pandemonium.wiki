@@ -1,0 +1,13 @@
+A list of people who seem interesting and might be good guests.
+
+## Professors/Instructors
+
+University of Minnesota
+
+- [Antonia Zhai](https://www-users.cs.umn.edu/~zhai/publications.html) - Compiler design
+- [Eric Van Wyk](https://www-users.cs.umn.edu/~evw/) - Extensible languages/compilers
+- [Stephen McCamant](https://www-users.cs.umn.edu/~smccaman/) - Program analysis for security
+- [Gopalan Nadathur](https://www-users.cs.umn.edu/~ngopalan/) - λProlog
+- [Mats Heimdahl](https://www.umsec.umn.edu/directory/mats-heimdahl) - Model-based programming
+- [Favonia](https://favonia.org/) - Homotopy Type Theory, Agda
+
