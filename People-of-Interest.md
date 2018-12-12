@@ -1,5 +1,10 @@
 A list of people who seem interesting and might be good guests.
 
+## PureScript Library/App Authors
+
+- [David Peter](https://david-peter.de/) - insect.sh, cube-composer, ps-quantities, ps-flare - Contacted by alex.d.berg1 12/12/18 "Participate in PureScript podcast?"
+- 
+
 ## Professors/Instructors
 
 University of Minnesota
@@ -9,5 +14,5 @@ University of Minnesota
 - [Stephen McCamant](https://www-users.cs.umn.edu/~smccaman/) - Program analysis for security
 - [Gopalan Nadathur](https://www-users.cs.umn.edu/~ngopalan/) - λProlog
 - [Mats Heimdahl](https://www.umsec.umn.edu/directory/mats-heimdahl) - Model-based programming
-- [Favonia](https://favonia.org/) - Homotopy Type Theory, Agda - Contacted by alex.d.berg1 about LambdaConf '19, contact about podcast later.
+- [Favonia](https://favonia.org/) - Homotopy Type Theory, Agda - Contacted by alex.d.berg1 12/12/18 about LambdaConf '19, contact about podcast later.
 
