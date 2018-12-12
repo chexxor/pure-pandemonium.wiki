@@ -9,5 +9,5 @@ University of Minnesota
 - [Stephen McCamant](https://www-users.cs.umn.edu/~smccaman/) - Program analysis for security
 - [Gopalan Nadathur](https://www-users.cs.umn.edu/~ngopalan/) - λProlog
 - [Mats Heimdahl](https://www.umsec.umn.edu/directory/mats-heimdahl) - Model-based programming
-- [Favonia](https://favonia.org/) - Homotopy Type Theory, Agda
+- [Favonia](https://favonia.org/) - Homotopy Type Theory, Agda - Contacted by alex.d.berg1 about LambdaConf '19, contact about podcast later.
 
