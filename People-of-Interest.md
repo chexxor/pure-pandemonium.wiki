@@ -1,9 +1,9 @@
 A list of people who seem interesting and might be good guests.
 
-## PureScript Library/App Authors
+## PureScript Library/App Authors/Contributors
 
 - [David Peter](https://david-peter.de/) - insect.sh, cube-composer, ps-quantities, ps-flare - Contacted by alex.d.berg1 12/12/18 "Participate in PureScript podcast?"
-- 
+- [Harry Garrood](https://harry.garrood.me/) - Pursuit, PS numeric hierarchy, ps-sequences
 
 ## Professors/Instructors
 
