@@ -16,3 +16,9 @@ University of Minnesota
 - [Mats Heimdahl](https://www.umsec.umn.edu/directory/mats-heimdahl) - Model-based programming
 - [Favonia](https://favonia.org/) - Homotopy Type Theory, Agda - Contacted by alex.d.berg1 12/12/18 about LambdaConf '19, contact about podcast later.
 
+## Pure FP Community
+
+- [@argumatronic](https://twitter.com/argumatronic/)
+- [@sassela](https://twitter.com/sassela/)
+- [@SusanPotter](https://twitter.com/SusanPotter/)
+- [@AnjanaVakil](https://twitter.com/AnjanaVakil/)
