@@ -16,3 +16,7 @@ Content segments common across episodes. They are helpful because 1) they give t
 
 - Relevant software updates (PureScript compiler, package management, doc-gen, websites, etc.)
 
+
+## Fun Segments
+
+- Word association
