@@ -18,7 +18,18 @@ University of Minnesota
 
 ## Pure FP Community
 
-- [@argumatronic](https://twitter.com/argumatronic/)
-- [@sassela](https://twitter.com/sassela/)
-- [@SusanPotter](https://twitter.com/SusanPotter/)
-- [@AnjanaVakil](https://twitter.com/AnjanaVakil/)
+- [@argumatronic]
+- [@sassela]
+- [@SusanPotter]
+- [@AnjanaVakil]
+- [@BeckyConning]
+- [@RosaCtrl]
+- [@bodil]
+- [@cyberglot]
+- [@luqui]
+- [@TamaraZRoberson]
+- [@tangled_zans]
+- [@vamchale]
+- [@fuzzcat]
+- [@lexi_lambda]
+- [@PttPrgrmmr]
