@@ -3,6 +3,7 @@
 Please participate in the PureScript Podcast planning!
 
 Planning:
+- [Target audiences](Target-Audiences)
 - [Topic ideas](Topic-Ideas)
 - [People of interest](People-of-Interest)
 - [Content segments](Content-Segments)
