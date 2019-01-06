@@ -16,9 +16,9 @@ Content segments common across episodes. They are helpful because 1) they give t
   - 5 min
   - Relevant concepts from math/other programming language/philosophy
   - Audiences: C, S, P
-- Community Contribution Commemoration
+- Contribution Commemoration
   - 2 min
-  - Mention of honorable/new community member's contribution
+  - Mention of honorable/new contribution to the PureScript ecosystem
   - Audiences: P
 - Code Commercial
   - 2 min
